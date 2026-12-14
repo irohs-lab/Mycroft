@@ -1,0 +1,5 @@
+datasets/Dogs_vs_Wolves
+datasets/Imagenet_subsets
+datasets/spawrious
+__pycache__/
+*.pyc
