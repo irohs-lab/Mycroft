@@ -1,6 +1,8 @@
 # Mycroft: Effective and Efficient External Data Augmentation
 
-This repository contains the official implementation for **Mycroft**, a data-sharing protocol designed to identify and share useful external data for augmenting a model trainer's dataset.  
+This is the official code repository for the TMLR paper **"Mycroft: Effective and Efficient External Data Augmentation"** ([OpenReview](https://openreview.net/forum?id=Lc3Xq2shHM)).
+
+**Mycroft** is a data-sharing protocol designed to identify and share useful external data for augmenting a model trainer's dataset.  
 
 Mycroft leverages gradient and feature similarity techniques to determine the utility of a data owner's dataset for improving a model trainer's performance on their specific task.  
 
